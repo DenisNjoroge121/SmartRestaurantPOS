@@ -74,6 +74,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Data\MenuRepository.vb" />
+    <Compile Include="Logic\OrderEngine.vb" />
     <Compile Include="MainPOS.vb">
       <SubType>Form</SubType>
     </Compile>
@@ -122,8 +123,6 @@
     </None>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Logic\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
 </Project>
