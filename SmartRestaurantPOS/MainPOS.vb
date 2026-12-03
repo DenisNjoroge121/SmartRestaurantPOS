@@ -276,6 +276,6 @@ Public Class MainPOS
     End Sub
 
     Private Sub ExitToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ExitToolStripMenuItem.Click
-
+        Application.Exit()
     End Sub
 End Class
