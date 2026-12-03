@@ -33,34 +33,35 @@ Partial Class MainPOS
         Me.lblClock = New System.Windows.Forms.ToolStripLabel()
         Me.tmrClock = New System.Windows.Forms.Timer(Me.components)
         Me.grpMenu = New System.Windows.Forms.GroupBox()
-        Me.cmbCategory = New System.Windows.Forms.ComboBox()
-        Me.lstMenuItems = New System.Windows.Forms.ListBox()
-        Me.nudQuantity = New System.Windows.Forms.NumericUpDown()
-        Me.txtNotes = New System.Windows.Forms.TextBox()
+        Me.Label3 = New System.Windows.Forms.Label()
+        Me.Label2 = New System.Windows.Forms.Label()
+        Me.Label1 = New System.Windows.Forms.Label()
         Me.btnAddItem = New System.Windows.Forms.Button()
+        Me.txtNotes = New System.Windows.Forms.TextBox()
+        Me.nudQuantity = New System.Windows.Forms.NumericUpDown()
+        Me.lstMenuItems = New System.Windows.Forms.ListBox()
+        Me.cmbCategory = New System.Windows.Forms.ComboBox()
         Me.errProvider = New System.Windows.Forms.ErrorProvider(Me.components)
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
-        Me.lstOrderLines = New System.Windows.Forms.ListBox()
-        Me.btnRemoveItem = New System.Windows.Forms.Button()
-        Me.cmbDiscount = New System.Windows.Forms.ComboBox()
-        Me.rbDineIn = New System.Windows.Forms.RadioButton()
+        Me.Label9 = New System.Windows.Forms.Label()
+        Me.Label8 = New System.Windows.Forms.Label()
+        Me.Label7 = New System.Windows.Forms.Label()
+        Me.Label6 = New System.Windows.Forms.Label()
+        Me.Label5 = New System.Windows.Forms.Label()
+        Me.Label4 = New System.Windows.Forms.Label()
+        Me.btnClearOrder = New System.Windows.Forms.Button()
+        Me.btnCheckout = New System.Windows.Forms.Button()
+        Me.lblGrandTotalValue = New System.Windows.Forms.Label()
+        Me.lblVatValue = New System.Windows.Forms.Label()
+        Me.lblDiscountValue = New System.Windows.Forms.Label()
+        Me.lblSubtotalValue = New System.Windows.Forms.Label()
         Me.grpServiceType = New System.Windows.Forms.GroupBox()
         Me.rbTakeaway = New System.Windows.Forms.RadioButton()
-        Me.lblSubtotalValue = New System.Windows.Forms.Label()
-        Me.lblDiscountValue = New System.Windows.Forms.Label()
-        Me.lblVatValue = New System.Windows.Forms.Label()
-        Me.lblGrandTotalValue = New System.Windows.Forms.Label()
-        Me.btnCheckout = New System.Windows.Forms.Button()
-        Me.btnClearOrder = New System.Windows.Forms.Button()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.Label9 = New System.Windows.Forms.Label()
+        Me.rbDineIn = New System.Windows.Forms.RadioButton()
+        Me.cmbDiscount = New System.Windows.Forms.ComboBox()
+        Me.btnRemoveItem = New System.Windows.Forms.Button()
+        Me.lstOrderLines = New System.Windows.Forms.ListBox()
+        Me.ExitToolStripMenuItem = New System.Windows.Forms.ToolStripMenuItem()
         Me.MenuStrip1.SuspendLayout()
         Me.ToolStrip1.SuspendLayout()
         Me.grpMenu.SuspendLayout()
@@ -76,12 +77,13 @@ Partial Class MainPOS
         Me.MenuStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.FileToolStripMenuItem, Me.OrderToolStripMenuItem, Me.HelpToolStripMenuItem})
         Me.MenuStrip1.Location = New System.Drawing.Point(0, 0)
         Me.MenuStrip1.Name = "MenuStrip1"
-        Me.MenuStrip1.Size = New System.Drawing.Size(1069, 30)
+        Me.MenuStrip1.Size = New System.Drawing.Size(1069, 28)
         Me.MenuStrip1.TabIndex = 0
         Me.MenuStrip1.Text = "MenuStrip1"
         '
         'FileToolStripMenuItem
         '
+        Me.FileToolStripMenuItem.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.ExitToolStripMenuItem})
         Me.FileToolStripMenuItem.Name = "FileToolStripMenuItem"
         Me.FileToolStripMenuItem.Size = New System.Drawing.Size(46, 24)
         Me.FileToolStripMenuItem.Text = "File"
@@ -111,9 +113,9 @@ Partial Class MainPOS
         '
         Me.ToolStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
         Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.lblStatus, Me.lblClock})
-        Me.ToolStrip1.Location = New System.Drawing.Point(0, 30)
+        Me.ToolStrip1.Location = New System.Drawing.Point(0, 28)
         Me.ToolStrip1.Name = "ToolStrip1"
-        Me.ToolStrip1.Size = New System.Drawing.Size(1069, 31)
+        Me.ToolStrip1.Size = New System.Drawing.Size(1069, 25)
         Me.ToolStrip1.TabIndex = 2
         Me.ToolStrip1.Text = "ToolStrip1"
         '
@@ -151,32 +153,41 @@ Partial Class MainPOS
         Me.grpMenu.TabStop = False
         Me.grpMenu.Text = "Menu Selection"
         '
-        'cmbCategory
+        'Label3
         '
-        Me.cmbCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.cmbCategory.FormattingEnabled = True
-        Me.cmbCategory.Location = New System.Drawing.Point(175, 39)
-        Me.cmbCategory.Name = "cmbCategory"
-        Me.cmbCategory.Size = New System.Drawing.Size(280, 24)
-        Me.cmbCategory.TabIndex = 0
+        Me.Label3.AutoSize = True
+        Me.Label3.Location = New System.Drawing.Point(31, 286)
+        Me.Label3.Name = "Label3"
+        Me.Label3.Size = New System.Drawing.Size(92, 16)
+        Me.Label3.TabIndex = 7
+        Me.Label3.Text = "Special Notes"
         '
-        'lstMenuItems
+        'Label2
         '
-        Me.lstMenuItems.FormattingEnabled = True
-        Me.lstMenuItems.ItemHeight = 16
-        Me.lstMenuItems.Location = New System.Drawing.Point(34, 86)
-        Me.lstMenuItems.Name = "lstMenuItems"
-        Me.lstMenuItems.Size = New System.Drawing.Size(421, 100)
-        Me.lstMenuItems.TabIndex = 1
+        Me.Label2.AutoSize = True
+        Me.Label2.Location = New System.Drawing.Point(31, 207)
+        Me.Label2.Name = "Label2"
+        Me.Label2.Size = New System.Drawing.Size(55, 16)
+        Me.Label2.TabIndex = 6
+        Me.Label2.Text = "Quantity"
         '
-        'nudQuantity
+        'Label1
         '
-        Me.nudQuantity.Location = New System.Drawing.Point(34, 239)
-        Me.nudQuantity.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
-        Me.nudQuantity.Name = "nudQuantity"
-        Me.nudQuantity.Size = New System.Drawing.Size(190, 22)
-        Me.nudQuantity.TabIndex = 2
-        Me.nudQuantity.Value = New Decimal(New Integer() {1, 0, 0, 0})
+        Me.Label1.AutoSize = True
+        Me.Label1.Location = New System.Drawing.Point(31, 42)
+        Me.Label1.Name = "Label1"
+        Me.Label1.Size = New System.Drawing.Size(103, 16)
+        Me.Label1.TabIndex = 5
+        Me.Label1.Text = "Select Category"
+        '
+        'btnAddItem
+        '
+        Me.btnAddItem.Location = New System.Drawing.Point(84, 439)
+        Me.btnAddItem.Name = "btnAddItem"
+        Me.btnAddItem.Size = New System.Drawing.Size(253, 33)
+        Me.btnAddItem.TabIndex = 4
+        Me.btnAddItem.Text = "Add Order"
+        Me.btnAddItem.UseVisualStyleBackColor = True
         '
         'txtNotes
         '
@@ -187,14 +198,32 @@ Partial Class MainPOS
         Me.txtNotes.Size = New System.Drawing.Size(421, 111)
         Me.txtNotes.TabIndex = 3
         '
-        'btnAddItem
+        'nudQuantity
         '
-        Me.btnAddItem.Location = New System.Drawing.Point(84, 439)
-        Me.btnAddItem.Name = "btnAddItem"
-        Me.btnAddItem.Size = New System.Drawing.Size(253, 33)
-        Me.btnAddItem.TabIndex = 4
-        Me.btnAddItem.Text = "Add Order"
-        Me.btnAddItem.UseVisualStyleBackColor = True
+        Me.nudQuantity.Location = New System.Drawing.Point(34, 239)
+        Me.nudQuantity.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
+        Me.nudQuantity.Name = "nudQuantity"
+        Me.nudQuantity.Size = New System.Drawing.Size(190, 22)
+        Me.nudQuantity.TabIndex = 2
+        Me.nudQuantity.Value = New Decimal(New Integer() {1, 0, 0, 0})
+        '
+        'lstMenuItems
+        '
+        Me.lstMenuItems.FormattingEnabled = True
+        Me.lstMenuItems.ItemHeight = 16
+        Me.lstMenuItems.Location = New System.Drawing.Point(34, 86)
+        Me.lstMenuItems.Name = "lstMenuItems"
+        Me.lstMenuItems.Size = New System.Drawing.Size(421, 100)
+        Me.lstMenuItems.TabIndex = 1
+        '
+        'cmbCategory
+        '
+        Me.cmbCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cmbCategory.FormattingEnabled = True
+        Me.cmbCategory.Location = New System.Drawing.Point(175, 39)
+        Me.cmbCategory.Name = "cmbCategory"
+        Me.cmbCategory.Size = New System.Drawing.Size(280, 24)
+        Me.cmbCategory.TabIndex = 0
         '
         'errProvider
         '
@@ -225,43 +254,115 @@ Partial Class MainPOS
         Me.GroupBox1.TabStop = False
         Me.GroupBox1.Text = "Active Order and Total"
         '
-        'lstOrderLines
+        'Label9
         '
-        Me.lstOrderLines.FormattingEnabled = True
-        Me.lstOrderLines.ItemHeight = 16
-        Me.lstOrderLines.Location = New System.Drawing.Point(34, 66)
-        Me.lstOrderLines.Name = "lstOrderLines"
-        Me.lstOrderLines.Size = New System.Drawing.Size(408, 100)
-        Me.lstOrderLines.TabIndex = 0
+        Me.Label9.AutoSize = True
+        Me.Label9.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label9.Location = New System.Drawing.Point(202, 397)
+        Me.Label9.Name = "Label9"
+        Me.Label9.Size = New System.Drawing.Size(114, 20)
+        Me.Label9.TabIndex = 16
+        Me.Label9.Text = "Grand Total:"
         '
-        'btnRemoveItem
+        'Label8
         '
-        Me.btnRemoveItem.Location = New System.Drawing.Point(84, 183)
-        Me.btnRemoveItem.Name = "btnRemoveItem"
-        Me.btnRemoveItem.Size = New System.Drawing.Size(275, 28)
-        Me.btnRemoveItem.TabIndex = 1
-        Me.btnRemoveItem.Text = "Remove Selected"
-        Me.btnRemoveItem.UseVisualStyleBackColor = True
+        Me.Label8.AutoSize = True
+        Me.Label8.Location = New System.Drawing.Point(219, 364)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(71, 16)
+        Me.Label8.TabIndex = 15
+        Me.Label8.Text = "VAT (16%)"
         '
-        'cmbDiscount
+        'Label7
         '
-        Me.cmbDiscount.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.cmbDiscount.FormattingEnabled = True
-        Me.cmbDiscount.Location = New System.Drawing.Point(222, 248)
-        Me.cmbDiscount.Name = "cmbDiscount"
-        Me.cmbDiscount.Size = New System.Drawing.Size(219, 24)
-        Me.cmbDiscount.TabIndex = 2
+        Me.Label7.AutoSize = True
+        Me.Label7.Location = New System.Drawing.Point(219, 330)
+        Me.Label7.Name = "Label7"
+        Me.Label7.Size = New System.Drawing.Size(59, 16)
+        Me.Label7.TabIndex = 14
+        Me.Label7.Text = "Discount"
         '
-        'rbDineIn
+        'Label6
         '
-        Me.rbDineIn.AutoSize = True
-        Me.rbDineIn.Location = New System.Drawing.Point(6, 21)
-        Me.rbDineIn.Name = "rbDineIn"
-        Me.rbDineIn.Size = New System.Drawing.Size(69, 20)
-        Me.rbDineIn.TabIndex = 3
-        Me.rbDineIn.TabStop = True
-        Me.rbDineIn.Text = "Dine In"
-        Me.rbDineIn.UseVisualStyleBackColor = True
+        Me.Label6.AutoSize = True
+        Me.Label6.Location = New System.Drawing.Point(219, 291)
+        Me.Label6.Name = "Label6"
+        Me.Label6.Size = New System.Drawing.Size(56, 16)
+        Me.Label6.TabIndex = 13
+        Me.Label6.Text = "Subtotal"
+        '
+        'Label5
+        '
+        Me.Label5.AutoSize = True
+        Me.Label5.Location = New System.Drawing.Point(219, 227)
+        Me.Label5.Name = "Label5"
+        Me.Label5.Size = New System.Drawing.Size(97, 16)
+        Me.Label5.TabIndex = 12
+        Me.Label5.Text = "Apply Discount"
+        '
+        'Label4
+        '
+        Me.Label4.AutoSize = True
+        Me.Label4.Location = New System.Drawing.Point(31, 36)
+        Me.Label4.Name = "Label4"
+        Me.Label4.Size = New System.Drawing.Size(61, 16)
+        Me.Label4.TabIndex = 11
+        Me.Label4.Text = "OrderList"
+        '
+        'btnClearOrder
+        '
+        Me.btnClearOrder.Location = New System.Drawing.Point(34, 462)
+        Me.btnClearOrder.Name = "btnClearOrder"
+        Me.btnClearOrder.Size = New System.Drawing.Size(197, 31)
+        Me.btnClearOrder.TabIndex = 10
+        Me.btnClearOrder.Text = "Clear Order"
+        Me.btnClearOrder.UseVisualStyleBackColor = True
+        '
+        'btnCheckout
+        '
+        Me.btnCheckout.Location = New System.Drawing.Point(277, 462)
+        Me.btnCheckout.Name = "btnCheckout"
+        Me.btnCheckout.Size = New System.Drawing.Size(165, 33)
+        Me.btnCheckout.TabIndex = 9
+        Me.btnCheckout.Text = "Checkout / Receipt"
+        Me.btnCheckout.UseVisualStyleBackColor = True
+        '
+        'lblGrandTotalValue
+        '
+        Me.lblGrandTotalValue.AutoSize = True
+        Me.lblGrandTotalValue.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblGrandTotalValue.Location = New System.Drawing.Point(376, 397)
+        Me.lblGrandTotalValue.Name = "lblGrandTotalValue"
+        Me.lblGrandTotalValue.Size = New System.Drawing.Size(65, 20)
+        Me.lblGrandTotalValue.TabIndex = 8
+        Me.lblGrandTotalValue.Text = "Label1"
+        '
+        'lblVatValue
+        '
+        Me.lblVatValue.AutoSize = True
+        Me.lblVatValue.Location = New System.Drawing.Point(393, 364)
+        Me.lblVatValue.Name = "lblVatValue"
+        Me.lblVatValue.Size = New System.Drawing.Size(48, 16)
+        Me.lblVatValue.TabIndex = 7
+        Me.lblVatValue.Text = "Label1"
+        '
+        'lblDiscountValue
+        '
+        Me.lblDiscountValue.AutoSize = True
+        Me.lblDiscountValue.Location = New System.Drawing.Point(393, 330)
+        Me.lblDiscountValue.Name = "lblDiscountValue"
+        Me.lblDiscountValue.Size = New System.Drawing.Size(48, 16)
+        Me.lblDiscountValue.TabIndex = 6
+        Me.lblDiscountValue.Text = "Label1"
+        '
+        'lblSubtotalValue
+        '
+        Me.lblSubtotalValue.AutoSize = True
+        Me.lblSubtotalValue.Location = New System.Drawing.Point(393, 291)
+        Me.lblSubtotalValue.Name = "lblSubtotalValue"
+        Me.lblSubtotalValue.Size = New System.Drawing.Size(48, 16)
+        Me.lblSubtotalValue.TabIndex = 5
+        Me.lblSubtotalValue.Text = "Label1"
         '
         'grpServiceType
         '
@@ -285,142 +386,49 @@ Partial Class MainPOS
         Me.rbTakeaway.Text = "Takeaway"
         Me.rbTakeaway.UseVisualStyleBackColor = True
         '
-        'lblSubtotalValue
+        'rbDineIn
         '
-        Me.lblSubtotalValue.AutoSize = True
-        Me.lblSubtotalValue.Location = New System.Drawing.Point(393, 291)
-        Me.lblSubtotalValue.Name = "lblSubtotalValue"
-        Me.lblSubtotalValue.Size = New System.Drawing.Size(48, 16)
-        Me.lblSubtotalValue.TabIndex = 5
-        Me.lblSubtotalValue.Text = "Label1"
+        Me.rbDineIn.AutoSize = True
+        Me.rbDineIn.Location = New System.Drawing.Point(6, 21)
+        Me.rbDineIn.Name = "rbDineIn"
+        Me.rbDineIn.Size = New System.Drawing.Size(69, 20)
+        Me.rbDineIn.TabIndex = 3
+        Me.rbDineIn.TabStop = True
+        Me.rbDineIn.Text = "Dine In"
+        Me.rbDineIn.UseVisualStyleBackColor = True
         '
-        'lblDiscountValue
+        'cmbDiscount
         '
-        Me.lblDiscountValue.AutoSize = True
-        Me.lblDiscountValue.Location = New System.Drawing.Point(393, 330)
-        Me.lblDiscountValue.Name = "lblDiscountValue"
-        Me.lblDiscountValue.Size = New System.Drawing.Size(48, 16)
-        Me.lblDiscountValue.TabIndex = 6
-        Me.lblDiscountValue.Text = "Label1"
+        Me.cmbDiscount.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.cmbDiscount.FormattingEnabled = True
+        Me.cmbDiscount.Location = New System.Drawing.Point(222, 248)
+        Me.cmbDiscount.Name = "cmbDiscount"
+        Me.cmbDiscount.Size = New System.Drawing.Size(219, 24)
+        Me.cmbDiscount.TabIndex = 2
         '
-        'lblVatValue
+        'btnRemoveItem
         '
-        Me.lblVatValue.AutoSize = True
-        Me.lblVatValue.Location = New System.Drawing.Point(393, 364)
-        Me.lblVatValue.Name = "lblVatValue"
-        Me.lblVatValue.Size = New System.Drawing.Size(48, 16)
-        Me.lblVatValue.TabIndex = 7
-        Me.lblVatValue.Text = "Label1"
+        Me.btnRemoveItem.Location = New System.Drawing.Point(84, 183)
+        Me.btnRemoveItem.Name = "btnRemoveItem"
+        Me.btnRemoveItem.Size = New System.Drawing.Size(275, 28)
+        Me.btnRemoveItem.TabIndex = 1
+        Me.btnRemoveItem.Text = "Remove Selected"
+        Me.btnRemoveItem.UseVisualStyleBackColor = True
         '
-        'lblGrandTotalValue
+        'lstOrderLines
         '
-        Me.lblGrandTotalValue.AutoSize = True
-        Me.lblGrandTotalValue.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.lblGrandTotalValue.Location = New System.Drawing.Point(376, 397)
-        Me.lblGrandTotalValue.Name = "lblGrandTotalValue"
-        Me.lblGrandTotalValue.Size = New System.Drawing.Size(65, 20)
-        Me.lblGrandTotalValue.TabIndex = 8
-        Me.lblGrandTotalValue.Text = "Label1"
+        Me.lstOrderLines.FormattingEnabled = True
+        Me.lstOrderLines.ItemHeight = 16
+        Me.lstOrderLines.Location = New System.Drawing.Point(34, 66)
+        Me.lstOrderLines.Name = "lstOrderLines"
+        Me.lstOrderLines.Size = New System.Drawing.Size(408, 100)
+        Me.lstOrderLines.TabIndex = 0
         '
-        'btnCheckout
+        'ExitToolStripMenuItem
         '
-        Me.btnCheckout.Location = New System.Drawing.Point(277, 462)
-        Me.btnCheckout.Name = "btnCheckout"
-        Me.btnCheckout.Size = New System.Drawing.Size(165, 33)
-        Me.btnCheckout.TabIndex = 9
-        Me.btnCheckout.Text = "Checkout / Receipt"
-        Me.btnCheckout.UseVisualStyleBackColor = True
-        '
-        'btnClearOrder
-        '
-        Me.btnClearOrder.Location = New System.Drawing.Point(34, 462)
-        Me.btnClearOrder.Name = "btnClearOrder"
-        Me.btnClearOrder.Size = New System.Drawing.Size(197, 31)
-        Me.btnClearOrder.TabIndex = 10
-        Me.btnClearOrder.Text = "Clear Order"
-        Me.btnClearOrder.UseVisualStyleBackColor = True
-        '
-        'Label1
-        '
-        Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(31, 42)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(103, 16)
-        Me.Label1.TabIndex = 5
-        Me.Label1.Text = "Select Category"
-        '
-        'Label2
-        '
-        Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(31, 207)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(55, 16)
-        Me.Label2.TabIndex = 6
-        Me.Label2.Text = "Quantity"
-        '
-        'Label3
-        '
-        Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(31, 286)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(92, 16)
-        Me.Label3.TabIndex = 7
-        Me.Label3.Text = "Special Notes"
-        '
-        'Label4
-        '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(31, 36)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(61, 16)
-        Me.Label4.TabIndex = 11
-        Me.Label4.Text = "OrderList"
-        '
-        'Label5
-        '
-        Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(219, 227)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(97, 16)
-        Me.Label5.TabIndex = 12
-        Me.Label5.Text = "Apply Discount"
-        '
-        'Label6
-        '
-        Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(219, 291)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(56, 16)
-        Me.Label6.TabIndex = 13
-        Me.Label6.Text = "Subtotal"
-        '
-        'Label7
-        '
-        Me.Label7.AutoSize = True
-        Me.Label7.Location = New System.Drawing.Point(219, 330)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(59, 16)
-        Me.Label7.TabIndex = 14
-        Me.Label7.Text = "Discount"
-        '
-        'Label8
-        '
-        Me.Label8.AutoSize = True
-        Me.Label8.Location = New System.Drawing.Point(219, 364)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(71, 16)
-        Me.Label8.TabIndex = 15
-        Me.Label8.Text = "VAT (16%)"
-        '
-        'Label9
-        '
-        Me.Label9.AutoSize = True
-        Me.Label9.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.2!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label9.Location = New System.Drawing.Point(202, 397)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(114, 20)
-        Me.Label9.TabIndex = 16
-        Me.Label9.Text = "Grand Total:"
+        Me.ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
+        Me.ExitToolStripMenuItem.Size = New System.Drawing.Size(224, 26)
+        Me.ExitToolStripMenuItem.Text = "Exit"
         '
         'MainPOS
         '
@@ -490,4 +498,5 @@ Partial Class MainPOS
     Friend WithEvents Label7 As Label
     Friend WithEvents Label6 As Label
     Friend WithEvents Label5 As Label
+    Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
 End Class
